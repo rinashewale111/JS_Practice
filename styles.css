@@ -28,7 +28,11 @@ main {
 
 button{
     padding: 15px 30px;
+<<<<<<< HEAD
     font-size: 30px;
+=======
+    font-size: 18px;
+>>>>>>> 6a01f17 (task2)
     border: none;
     border-radius: 5px;
     background-color: #ff5722;
@@ -42,4 +46,7 @@ button{
 button:active{
     scale: 0.95;
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 6a01f17 (task2)
