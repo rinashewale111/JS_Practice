@@ -11,8 +11,8 @@ body {
     font-family: apple;
 }
 
-body{
-        overflow: hidden;
+body {
+    overflow: hidden;
 
 }
 
@@ -23,16 +23,14 @@ main {
     justify-content: center;
     align-items: center;
     background-color: #111;
-   
+
 }
 
-button{
+button {
     padding: 15px 30px;
-
     font-size: 30px;
-
     font-size: 18px;
-
+    font-size: 18px;
     border: none;
     border-radius: 5px;
     background-color: #ff5722;
@@ -43,6 +41,6 @@ button{
     position: relative;
 }
 
-button:active{
+button:active {
     scale: 0.95;
 }
